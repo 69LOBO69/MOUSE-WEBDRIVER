@@ -1,0 +1,6 @@
+{
+  "name": "Ant Esports DB40 Driver",
+  "description": "Audited and rebuilt English-first WebHID mouse driver for the Ant Esports DB40 (M716 / 0x00710199) featuring live RGB lighting controls, 1-click Rapidfire macro builder, DPI/sensor tuning, and verified bug audit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
